@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd C:\\\\Users\\\\Iqbal\\\\Desktop\\\\Arun\\\\Claude\\\\Day7:*)"
+    ]
+  }
+}
